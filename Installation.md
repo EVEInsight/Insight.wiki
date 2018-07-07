@@ -1,0 +1,1 @@
+This page describes how to install Insight on a server.
