@@ -1,6 +1,21 @@
 # Installation Options
 This installation guide covers installing Insight and its required packages from source. Compiled versions of Insight are available under [releases](https://github.com/Nathan-LS/Insight/releases) for Windows and Linux.
 
+# Table of Contents
+- [Installation Options](#installation-options)
+- [Table of Contents](#table-of-contents)
+- [Requirements (installing from source)](#requirements--installing-from-source-)
+- [Installation steps](#installation-steps)
+    - [Cloning the project and making your virtualenv](#cloning-the-project-and-making-your-virtualenv)
+    - [Installing Required Packages](#installing-required-packages)
+    - [SDE database and cleaning files](#sde-database-and-cleaning-files)
+    - [Configuration Steps](#configuration-steps)
+      - [Discord](#discord)
+      - [EVE Developer](#eve-developer)
+- [Running Insight](#running-insight)
+    - [Inviting your new bot](#inviting-your-new-bot)
+- [Further Reading](#further-reading)
+
 # Requirements (installing from source)
 * Python 3.6+ (prior versions of python will not work)
 * Packages in requirements.txt
@@ -8,7 +23,7 @@ This installation guide covers installing Insight and its required packages from
 * The latest [sqlite-latest.sqlite.bz2](https://www.fuzzwork.co.uk/dump/) from Fuzzwork
 * Git
 
-## Installation steps
+# Installation steps
 This guide will step you through setting up Insight on a Ubuntu server. It is strongly recommended to use Linux over Windows as you will need Docker to make the Swagger Client library. You will be unable to run Docker with Windows 10 Home as Windows 10 professional is required. 
 
 Note: A recent version of Ubuntu 18.04+ is recommended as python 3.6 is included in the default repositories and does not require additional steps to install. You will need to build python 3.6 from source if your Linux distro only includes an earlier version of python in the repositories.  
