@@ -39,7 +39,7 @@ screen -S insight -X quit
 
 
 # Start Insight on startup (Ubuntu)
-Assuming you followed the guide above to create a start script, begin editing the crontab:
+Assuming you followed the [guide to create a start script](#running-insight-in-the-backgroundubuntu), begin editing the crontab:
 ```
 crontab -e
 ```
