@@ -128,7 +128,7 @@ callback_url = ExampleCallbackURLGoesHere
 ;esi-alliances.read_contacts.v1
 ```
 
-Save and rename your configuration file to **config.ini**. If you are using nano and the CLI, type **CRTL-X**, **Y**, **ENTER** and run the command:
+Save and rename your configuration file to **config.ini**. If you are using nano and the CLI, type **'CRTL-X'**, **'Y'**, **'ENTER'** and run the command:
 
 ```
 mv default-config.ini config.ini
