@@ -129,7 +129,7 @@ In the **Permissions** pane make sure the following scopes are listed under **Re
 * esi-corporations.read_contacts.v1
 * esi-alliances.read_contacts.v1
 
-Specify ```https://localhost:/InsightCallback``` as your **Callback URL**. After authenticating, Discord users will be redirected to your callback URL. You can modify the URL to point to your website if you host a custom landing page, otherwise the user will simply be directed to a blank page on localhost after which they paste the given callback URL into the Discord direct message. 
+Specify ```https://localhost/InsightCallback``` as your **Callback URL**. After authenticating, Discord users will be redirected to your callback URL. You can modify the URL to point to your website if you host a custom landing page, otherwise the user will simply be directed to a blank page on localhost after which they paste the given callback URL into the Discord direct message. 
 
 Click **Create Application**, and then view your newly created application. Copy and paste the **Client ID:**, **Secret Key**, and **Callback URL:** into the appropriate sections in your open configuration file like so:
 ```
