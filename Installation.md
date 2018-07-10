@@ -152,8 +152,8 @@ https://discordapp.com/api/oauth2/authorize?client_id=ClientIDGoesHere&permissio
 ``` 
 
 # Further Reading
-* [Running Insight in the background with Ubuntu]()
-* [Start Insight at Ubuntu boot]()
+* [Running Insight in the background with Ubuntu](https://github.com/Nathan-LS/Insight/wiki/Running-Insight-in-the-background(Ubuntu)#running-insight-in-the-backgroundubuntu)
+* [Start Insight at Ubuntu boot](https://github.com/Nathan-LS/Insight/wiki/Running-Insight-in-the-background(Ubuntu)#start-insight-on-startup-ubuntu)
 
 
  
