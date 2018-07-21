@@ -1,5 +1,5 @@
 # Installation Options
-This installation guide covers installing Insight and its required packages from source. Compiled versions of Insight are available under [releases](https://github.com/Nathan-LS/Insight/releases) for Windows and Linux.
+This installation guide covers installing Insight and its required packages from source. Compiled versions of Insight are available under [releases](https://github.com/Nathan-LS/Insight/releases) for Windows and Linux and include all of the necessary packages and SDE database. If you are unfamiliar with installing packages and running applications on the Python Interpreter in Linux consider using the compiled versions.
 
 # Table of Contents
 - [Installation Options](#installation-options)
@@ -96,8 +96,7 @@ We now need to create Discord and CCP Developer applications.
 
 Open the file **Insight/default-config.ini** in a text editor or run this command if using the command line interface:
 ```
-cd Insight
-nano default-config.ini
+nano Insight/default-config.ini
 ```
 
 #### Discord
