@@ -28,7 +28,7 @@ This guide will step you through setting up Insight on a Ubuntu server. It is st
 
 Note: A recent version of Ubuntu 18.04+ is recommended as python 3.6 is included in the default repositories and does not require additional steps to install. You will need to build python 3.6 from source if your Linux distro only includes an earlier version of python in the repositories.  
 
-Lets start by making sure we install all of the required packages we will need to run Insight
+Let's start by making sure have all of the required packages needed to run Insight:
 ```
 sudo apt-get update
 sudo apt-get install curl git python3 python3-pip python3-venv
@@ -56,8 +56,8 @@ git clone https://github.com/Nathan-LS/Insight.git
 Let's create a python virtual environment in the Insight project directory and activate it. A virtual environment allows the user to install python packages to a virtual environment on a per-project basis without installing them to the global python environment. 
 ```
 cd Insight
-python3 -m venv InsightEnv
-source InsightEnv/bin/activate
+python3 -m venv venv
+source venv/bin/activate
 ```
 
 ### Installing Required Packages
