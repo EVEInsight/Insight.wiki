@@ -84,22 +84,19 @@ Now we will install the remaining packages specified in Insight's requirements.t
 pip3 install -r requirements.txt
 ```
 
-### SDE database and cleaning files
+### SDE database
 Download and extract the latest SDE sqlite database archive from Fuzzwork.
 ```
 wget https://www.fuzzwork.co.uk/dump/sqlite-latest.sqlite.bz2
 bunzip2 sqlite-latest.sqlite.bz2
 ```
-At this point we are nearly ready to go. You can optionally remove the python-client folder as it's already installed and no longer needed.
-```
-rm python-client/ -R
-```
 
 ### Configuration Steps
 We now need to create Discord and CCP Developer applications.
 
-Open file **default-config.ini** in a text editor or run this command if using the command line interface:
+Open the file **Insight/default-config.ini** in a text editor or run this command if using the command line interface:
 ```
+cd Insight
 nano default-config.ini
 ```
 
@@ -143,10 +140,10 @@ callback_url = ExampleCallbackURLGoesHere
 ;esi-alliances.read_contacts.v1
 ```
 
-Save and rename your configuration file to **config.ini**. If you are using nano and the CLI, type **'CRTL-X'**, **'Y'**, **'ENTER'** and run the command:
+Save and rename your configuration file to **config.ini**, moving it to the current directory. If you are using nano and the CLI, type **'CRTL-X'**, **'Y'**, **'ENTER'** and run the command:
 
 ```
-mv default-config.ini config.ini
+mv Insight/default-config.ini config.ini
 ```
 
 
@@ -154,7 +151,7 @@ mv default-config.ini config.ini
 Congratulations! You are now ready to run Insight! To start Insight using your virtual environment run:
 
 ```
-python3 main.py -api
+python3 Insight -api
 ```
 Insight will now begin importing data from the SDE so on first time installations this could take about 10 minutes to copy the needed information over. Running Insight with the **-api** argument will ensure Insight has the latest, up to date information from CCP when the bot initially loads.
 
@@ -169,7 +166,3 @@ https://discordapp.com/api/oauth2/authorize?client_id=ClientIDGoesHere&permissio
 # Further Reading
 * [Running Insight in the background with Ubuntu](https://github.com/Nathan-LS/Insight/wiki/Running-Insight-in-the-background(Ubuntu)#running-insight-in-the-backgroundubuntu)
 * [Start Insight at Ubuntu boot](https://github.com/Nathan-LS/Insight/wiki/Running-Insight-in-the-background(Ubuntu)#start-insight-on-startup-ubuntu)
-
-
- 
- 
