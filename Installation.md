@@ -152,7 +152,7 @@ Congratulations! You are now ready to run Insight! To start Insight using your v
 ```
 python3 Insight -api
 ```
-Insight will now begin importing data from the SDE so on first time installations this could take about 10 minutes to copy the needed information over. Running Insight with the **-api** argument will ensure Insight has the latest, up to date information from CCP when the bot initially loads.
+Insight will now start and begin importing data from the SDE. On initial runs it can take up to 10 minutes to import everything. It is recommended to always start Insight with the **-api** flag as this will force a recheck of the SDE and ESI indexes and download any missing data. Note: Running with the **-api** flag does not re-import everything, only missing pieces.
 
 ### Inviting your new bot
 You need your Discord application's client ID found [here](https://discordapp.com/developers/applications/me) to invite your newly created bot. Select your Discord application and copy down the **Client ID**.
