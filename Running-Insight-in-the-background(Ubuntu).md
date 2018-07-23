@@ -1,55 +1,45 @@
 # Running Insight in the background(Ubuntu)
-This guide assumes you followed the installation guide found [here](https://github.com/Nathan-LS/Insight/wiki/Installation).
-
+Insight includes startup and stop shell scripts in the **/scripts** directory.
 Ensure you have **screen**:
 ```
 sudo apt-get update
 sudo apt-get install screen
 ```
-Assuming the paths from the installation guide we will create a new executable file to make the virtual environment run Insight in a screen session named **insight**. The code will navigate to Insight's project directory, pull any updates from Git, and then start the bot.
+Allow the files to have execute permissions:
 ```
-nano insight_start.sh
-```
-Paste the following code
-```
-cd ~/InsightProjectFiles/Insight
-git pull
-screen -dmS insight InsightEnv/bin/python3 main.py -api
-```
-Save this file by typing **'CRTL-X'**, **'Y'**, **'ENTER'**.
-
-Allow the file to have execute permissions:
-```
+cd scripts
 chmod +x insight_start.sh
+chmod +x insight_stop.sh
 ```
 
-Running this file
+Execute the script, assuming you have a python virtual environment named **venv** in the Git root directory.
 ```
-~/InsightProjectFiles/Insight/insight_start.sh
+./insight_start.sh
 ```
 Will start insight in a screen session accessible by running:
 ```
-screen -r insight
+screen -r eveInsight
 ```
 
 You can use the keyboard shortcut **CRTL-A-D** to minimize the screen session into the background. To terminate Insight, run:
 ```
-screen -S insight -X quit
+screen -S eveInsight -X quit
 ```
+or use the provided ```insight_stop.sh``` script.
 
 
 # Start Insight on startup (Ubuntu)
-Assuming you followed the [guide to create a start script](#running-insight-in-the-backgroundubuntu), begin editing the crontab:
+You can edit crontab to start Insight on startup using the provided shell scripts.
 ```
 crontab -e
 ```
 
 Add the following entry at the end of the file:
 ```
-@reboot ~/InsightProjectFiles/Insight/insight_start.sh
+@reboot ~/YourPathToInsightGitFolder/scripts/insight_start.sh
 ```
 
-Save this file by typing **'CRTL-X'**, **'Y'**, **'ENTER'** if you are using **nano**. Now when Ubuntu starts the Insight startup script will be called, creating a screen session named **insight**.
+Save this file by typing **'CRTL-X'**, **'Y'**, **'ENTER'** if you are using **nano**. Now when Ubuntu starts the Insight startup script will be called, creating a screen session named **eveInsight**.
  
 
 
