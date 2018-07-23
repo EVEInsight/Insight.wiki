@@ -25,7 +25,7 @@ You can use the keyboard shortcut **CRTL-A-D** to minimize the screen session in
 ```
 screen -S eveInsight -X quit
 ```
-or use the provided ```insight_stop.sh``` script.
+or execute the provided ```insight_stop.sh``` script.
 
 
 # Start Insight on startup (Ubuntu)
