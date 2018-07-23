@@ -150,9 +150,9 @@ mv Insight/default-config.ini config.ini
 Congratulations! You are now ready to run Insight! To start Insight using your virtual environment run:
 
 ```
-python3 Insight -api
+python3 Insight
 ```
-Insight will now start and begin importing data from the SDE. On initial runs it can take up to 10 minutes to import everything. It is recommended to always start Insight with the **-api** flag as this will force a recheck of the SDE and ESI indexes and download any missing data. Note: Running with the **-api** flag does not re-import everything, only missing pieces.
+Insight will now start and begin importing data from the SDE. On the first initial run it can take up to 10 minutes to import everything from the SDE. On subsequent runs Insight will only import missing static data which takes little time.
 
 ### Inviting your new bot
 You need your Discord application's client ID found [here](https://discordapp.com/developers/applications/me) to invite your newly created bot. Select your Discord application and copy down the **Client ID**.
