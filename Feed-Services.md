@@ -3,5 +3,66 @@ Insight provides live killmail feeds streamed from zKillboard. Feeds can be crea
 Insight feed types are divided between 2 categories: base and preconfigured. Base feeds offer full customization and configuration editing. Preconfigured feeds are derived from base feeds and offer a custom spin on feed features. Preconfigured feeds are static and unchangeable for the most part. 
 # Base Feeds
 ### Entity 
-This feed displays PvP activity for a set of tracked entities. Entities are characters, corporations, or alliances. This feed is ideal for personal, corporate, alliance, or coalition killboard streaming.  
+This feed displays PvP activity for a set of tracked entities. Entities are characters, corporations, or alliances. This feed is ideal for personal, corporate, alliance, or coalition killboard streaming. Multiple entities can be added to the entity feed for tracking multiple pilots, corps, etc. 
+
+![](https://raw.githubusercontent.com/Nathan-LS/Insight/dev/docs/images/entity_k.png)
+
+#### Available configuration settings
+Available after creation using the ```!settings``` command. Some of these options are defined on initial feed creation.
+* Add tracked entities
+     * Prompts the search for an entity by name. After searching, Insight will display a list of matched character, corporation, and alliance names to choose from. The user can search again or select an entity to add as a tracked entity.
+* Display POD(capsule) mails
+     * Sets the feed to either ignore or display POD mails.
+* Set kill/loss mode
+     * Sets the feed to one of three options:
+          * Shows kills only
+          * Show losses only 
+          * Show both kills and losses
+* Remove tracking
+     * Remove a previously added tracked entity from the feed.
+### Capital Radar 
+Capital radar feeds track hostile super, capital, or blops activity within a lightyear proximity of a base system. Radar feeds are ideal for tracking hostile incursions into friendly space, hunting expensive targets within jump range, or detecting capital escalations. Radar feeds feature an ally blacklist to ignore friendly capitals within your proximity while displaying hostile activity. Radar feeds are capable of mentioning @here or @everyone if desired.
+
+![](https://raw.githubusercontent.com/Nathan-LS/Insight/dev/docs/images/radar_recent.png)
+
+The visual embedded object provides valuable intel such as:
+* Aggressor alliance logo and shiptype image.
+* Overview of tracked ship type and count for a killmail.
+* Location data when available. Ex: Near **Planet 5**, **Sun**, **Planet 1 Moon 5**, etc.
+* Clickable Dotlan routes from your base system to target system for different ship classes. 
+* zKillboard killmail link.
+
+#### Available configuration settings
+Available after creation using the ```!settings``` command. Some of these options are defined on initial feed creation.
+* Add or modify base systems
+     * Prompts the user to enter a name and returns a list of matched systems for the user to choose from. Once selected, Insight will prompt for the lightyear radius integer to track from the system. 
+     * Only killmails that occur within the lightyear radius will be posted to the channel.  
+     * Multiple systems with varying lightyear ranges can be added to a single radar feed.
+     * If multiple base systems exist, Insight will post the killmail if it falls within range of at least one of the systems.
+     * Adding a system already listed as a base system allows you to modify the range.
+* Ship group tracking and mention modes:
+     * Users can select a subset or all of the following ship groups to track in a feed. The mention mode and displayed visual is determined by the highest valued attacking ship group after filtering is applied. Mention limit is: max of 1 @here or @everyone per feed/15 minutes to avoid spam.
+     * Ship groups:
+          * Supercarrier and titan
+          * Regular capital (FAX, dread, carrier, Rorqual)
+          * Black ops battleship
+     * Available mention modes for each group:
+          * No mention
+          * @here
+          * @everyone 
+* Set maximum age
+     * Sets the maximum delay, in minutes, that mails will be posted to the feed. Fetched mails occurring more than the set age will not pushed to the channel. 
+* Remove a base system
+     * Insight will prompt the user to remove a base system from the feed.
+* Manage feed sync settings
+     * Same as ```!sync``` command. This command brings up options for syncing EVE contacts for adding allies to the radar blacklist.
+
+#### How radar filtering works
+1. Insight receives a mail and determines the number of minutes ago it occurred. Ignore if delay exceeds the radar's set max age.
+1. Determine if the system is within specified lightyear range of at least one of your base systems. Mail is ignored if not within range of any system.
+2. Filter all attacking ship groups, applying a whitelist of tracked groups. Ignore mail if leftover count is equal to 0.
+3. Insight takes the whitelisted attackers from step 2 and applies a blacklist of your allied contacts. Ignore mail if leftover count is equal to 0.
+4. Determine attacker flying in the highest valued ship group from the remaining filtered attackers in step 3. This highest attacker and their ship type will make the visual embed.
+5. Determine if Insight can mention and match the mention mode of the highest attacking ship group from step 4 with radar settings.
+6. Enqueue visual mail to be posted.
 
