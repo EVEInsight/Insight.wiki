@@ -1,5 +1,5 @@
 # Installation Options
-This installation guide covers installing Insight and its required packages from source. Compiled versions of Insight are available under [releases](https://github.com/Nathan-LS/Insight/releases) for Windows and Linux and include all of the necessary packages and SDE database. If you are unfamiliar with installing packages and running applications on the Python Interpreter in Linux consider using the compiled versions.
+This installation guide covers installing Insight and the required packages from source. Binary versions of Insight are available under [releases](https://github.com/Nathan-LS/Insight/releases) for Windows and Linux which include all of the necessary packages and SDE database. If you are unfamiliar with installing packages and running applications on the Python Interpreter in Linux consider using the binary versions.
 
 # Table of Contents
 - [Installation Options](#installation-options)
@@ -24,11 +24,11 @@ This installation guide covers installing Insight and its required packages from
 * Git
 
 # Installation steps
-This guide will step you through setting up Insight on a Ubuntu server. It is strongly recommended to use Linux over Windows as you will need Docker to make the Swagger Client library. You will be unable to run Docker with Windows 10 Home as Windows 10 professional is required. 
+This guide will step you through setting up Insight with Ubuntu server. It is strongly recommended to use Linux over Windows as you will need Docker to make the Swagger Client library. You will be unable to run Docker with Windows 10 Home since Windows 10 professional is required. 
 
-Note: A recent version of Ubuntu 18.04+ is recommended as python 3.6 is included in the default repositories and does not require additional steps to install. You will need to build python 3.6 from source if your Linux distro only includes an earlier version of python in the repositories.  
+Note: A recent version of Ubuntu 18.04+ is recommended as Python 3.6 is included in the default repositories. You will need to build Python 3.6 from source if your Linux distribution only includes an earlier version of python in the repositories.  
 
-Let's start by making sure have all of the required packages needed to run Insight:
+Let's start by making sure we have all of the required packages needed to run Insight:
 ```
 sudo apt-get update
 sudo apt-get install curl git python3 python3-pip python3-venv
@@ -44,7 +44,7 @@ Python 3.6.5
 Note: Insight requires at least Python 3.6. Earlier versions of Python (3.5, 3.4) will not work.
 
 ### Cloning the project and making your virtualenv
-Navigate to where you wish to keep the Insight Project and make a new project directory. In this example we will create a folder in the currently logged in user's home directory to store files.
+Navigate to where you wish to keep the Insight project and make a new project directory. In this example we will create a folder in the currently logged in user's home directory to store files.
 ```
 mkdir ~/InsightProjectFiles
 cd ~/InsightProjectFiles
