@@ -1,5 +1,13 @@
 Insight utilizes various colors to provide various state information.
 
+# Table of contents
+- [Bot Status](#bot-status)
+  * [Format](#format)
+  * [Status colors](#status-colors)
+- [Embedded visual left sidebar](#embedded-visual-left-sidebar)
+  * [Entity Feeds](#entity-feeds)
+  * [Capital radar feeds](#capital-radar-feeds)
+
 # Bot Status
 ![](https://raw.githubusercontent.com/Nathan-LS/Insight/dev/docs/images/botstatus.png)
 ## Format 
