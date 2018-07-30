@@ -1,5 +1,5 @@
 # Installation Options
-This installation guide covers installing Insight and the required packages from source. Binary versions of Insight are available under [releases](https://github.com/Nathan-LS/Insight/releases) for Windows and Linux which include all of the necessary packages and SDE database. If you are unfamiliar with installing packages and running applications on the Python Interpreter in Linux consider using the binary versions.
+This installation guide covers installing Insight and the required packages from source. Binary versions of Insight are available under [releases](https://github.com/Nathan-LS/Insight/releases) for Windows and Linux which include all of the necessary packages and SDE database. Binary versions follow release tags from the main branch and allow you to skip this guide. If you are unfamiliar with installing packages and running applications on the Python Interpreter in Linux consider using the binary versions.
 
 # Table of Contents
 - [Installation Options](#installation-options)
