@@ -26,10 +26,10 @@ Capital radar feeds track hostile super, capital, or blops activity within a set
 ![](https://raw.githubusercontent.com/Nathan-LS/Insight/dev/docs/images/radar_recent.png)
 
 The visual embedded object provides valuable intel such as:
-* Aggressor alliance logo and shiptype image.
-* Overview of tracked ship type and count for a killmail.
+* Aggressor alliance logo and ship type render.
+* Overview of tracked ship types and count for a killmail.
 * Location data when available. Ex: Near **Planet 5**, **Sun**, **Planet 1 Moon 5**, etc.
-* Clickable Dotlan routes from your base system to target system for different ship classes. 
+* Clickable Dotlan routes from your base system to target system for various ship classes. 
 * zKillboard killmail link.
 
 ### Available configuration settings
@@ -59,10 +59,10 @@ Available after creation using the ```!settings``` command. Some of these option
 
 ### How radar filtering works
 1. Insight receives a mail and determines the number of minutes ago it occurred. Ignore if delay exceeds the radar set max age.
-1. Determine if the system is within specified lightyear range of at least one of the base systems. Mail is ignored if it's not within range of any system.
-2. Filter all attacking ship groups, applying a whitelist of tracked groups. Ignore mail if leftover count is equal to 0.
-3. Insight takes the whitelisted attackers from step 2 and applies a blacklist of your allied contacts. Ignore mail if leftover count is equal to 0.
-4. Determine attacker flying in the highest valued ship group from the remaining filtered attackers in step 3. This highest attacker and their ship type will make the visual embed.
+1. Determine if the system is within the specified lightyear range of at least one of the base systems. Mail is ignored if it's not within range of any system.
+2. Filter all attacking ship groups, applying a whitelist of tracked groups. Ignore mail if remainder count is equal to 0.
+3. Insight takes the whitelisted attackers from step 2 and applies a blacklist of your allied contacts. Ignore mail if remainder count is equal to 0.
+4. Determine attacker flying in the highest valued ship group from the remaining filtered attackers in step 4. This highest attacker and their ship type will make the visual embed.
 5. Determine if Insight can mention then match the mention mode of the highest attacking ship group from step 4 with radar settings.
 6. Enqueue visual mail for posting.
 
