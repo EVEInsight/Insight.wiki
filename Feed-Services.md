@@ -12,6 +12,7 @@ Insight provides live killmail feeds streamed from zKillboard. Feeds can be crea
   * [Abyssal losses](#abyssal-losses)
   * [Excavator losses](#excavator-losses)
   * [Alliance Tournament system stream](#alliance-tournament-system-stream)
+  * [Freighter Ganks](#freighter-ganks)
   * [Officer Hunter](#officer-hunter)
   * [Universal supers](#universal-supers)
   * [Alliance Tournament Ship Radar](#alliance-tournament-ship-radar)
@@ -94,6 +95,10 @@ Preconfigured feeds are derived from base feeds and offer a custom spin on featu
 ## Excavator losses 
 * Derived from: Entity feed
 * This feed displays all excavator mining drone losses.
+* Available configuration modifications: None
+## Freighter Ganks
+* Derived from: Entity feed
+* This feed displays all freighters and jump freighters destroyed in high-security space.
 * Available configuration modifications: None
 ## Alliance Tournament system stream 
 * Derived from: Entity feed
