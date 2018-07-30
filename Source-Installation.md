@@ -16,17 +16,17 @@ This installation guide covers installing Insight and the required packages from
     - [Inviting your new bot](#inviting-your-new-bot)
 - [Further Reading](#further-reading)
 
-# Requirements (installing from source)
-* Python 3.6+ (prior versions of python will not work)
+# Requirements (running from source)
+* Python 3.5.3+ (prior versions of Python will not work)
 * Packages in requirements.txt
 * Docker
 * The latest [sqlite-latest.sqlite.bz2](https://www.fuzzwork.co.uk/dump/) from Fuzzwork
 * Git
 
 # Installation steps
-This guide will step you through setting up Insight with Ubuntu server. It is strongly recommended to use Linux over Windows as you will need Docker to make the Swagger Client library. You will be unable to run Docker with Windows 10 Home since Windows 10 professional is required. 
+This guide will step you through setting up Insight with Ubuntu server. It is strongly recommended to use Linux over Windows as you will need Docker to make the Swagger Client library. You will be unable to run Docker with Windows 10 Home since Windows 10 Professional is required. 
 
-Note: A recent version of Ubuntu 18.04+ is recommended as Python 3.6 is included in the default repositories. You will need to build Python 3.6 from source if your Linux distribution only includes an earlier version of python in the repositories.  
+Note: A recent version of Ubuntu 18.04+ is recommended as Python 3.6 is included in the default repositories. You will need to build Python 3.5.3+ from source if your Linux distribution only includes an earlier version of python in the repositories.  
 
 Let's start by making sure we have all of the required packages needed to run Insight:
 ```
@@ -41,10 +41,10 @@ You should see:
 ```
 Python 3.6.5
 ```
-Note: Insight requires at least Python 3.6. Earlier versions of Python (3.5, 3.4) will not work.
+Note: Insight requires at least Python 3.5.3+. Earlier versions of Python will not work.
 
 ### Cloning the project and making your virtualenv
-Navigate to where you wish to keep the Insight project and make a new project directory. In this example we will create a folder in the currently logged in user's home directory to store files.
+Navigate to where you wish to keep the Insight project and make a new project directory. In this example, we will create a directory in the current user's home directory to store files.
 ```
 mkdir ~/InsightProjectFiles
 cd ~/InsightProjectFiles
@@ -60,11 +60,11 @@ python3 -m venv venv
 source venv/bin/activate
 ```
 
-### Installing Required Packages
+### Installing required packages
 We are now ready to start installing required packages to our activated virtual environment. First, we need to install the Swagger python-client using Docker. To install Docker Community Edition from Docker's official repos, visit [Docker Ubuntu Install Guide](https://docs.docker.com/install/linux/docker-ce/ubuntu/#set-up-the-repository) before proceeding.
 
 
-Once docker is installed we are ready to begin making our swagger client. This command will download the Swagger Docker image and make a python client according to the latest CCP ESI release. Optionally see [CCP Codegen Blog](https://developers.eveonline.com/blog/article/swagger-codegen-update) for more info.
+Once docker is installed we are ready to begin making our swagger client. This command will download the Swagger Docker image and make a python client according to the latest CCP ESI release. Optionally, see [CCP Codegen Blog](https://developers.eveonline.com/blog/article/swagger-codegen-update) for more info.
 You may need to precede the command with ```sudo``` if you get permission errors.
 
 ```
@@ -127,7 +127,7 @@ In the **Permissions** pane make sure the following scopes are listed under **Re
 
 Specify ```https://localhost/InsightCallback``` as your **Callback URL**. After authenticating, Discord users will be redirected to your callback URL. You can modify the URL to point to your website if you host a custom landing page, otherwise the user will simply be directed to a blank page on localhost after which they paste the given callback URL into the Discord direct message. 
 
-Click **Create Application**, and then view your newly created application. Copy and paste the **Client ID:**, **Secret Key**, and **Callback URL:** into the appropriate sections in your open configuration file like so:
+Click **Create Application** and then view your newly created application. Copy the **Client ID:**, **Secret Key**, and **Callback URL:** into the appropriate sections in your open configuration file like so:
 ```
 [ccp_developer]
 client_id = ExampleClientIDGoesHere
@@ -139,7 +139,7 @@ callback_url = ExampleCallbackURLGoesHere
 ;esi-alliances.read_contacts.v1
 ```
 
-Save and rename your configuration file to **config.ini**, moving it to the current directory. If you are using nano and the CLI, type **'CRTL-X'**, **'Y'**, **'ENTER'** and run the command:
+Save and rename your configuration file to **config.ini**, moving it to the current directory. If you are using nano and the CLI, use the following shortcuts: **'CRTL-X'**, **'Y'**, **'ENTER'** and run the command:
 
 ```
 mv Insight/default-config.ini config.ini
@@ -152,7 +152,7 @@ Congratulations! You are now ready to run Insight! To start Insight using your v
 ```
 python3 Insight
 ```
-Insight will now start and begin importing data from the SDE. On the first initial run it can take up to 10 minutes to import everything from the SDE. On subsequent runs Insight will only import missing static data which takes little time.
+Insight will start and begin importing data from the SDE. On the first initial run it can take up to 10 minutes to import everything from the SDE. On subsequent runs Insight will only import missing static data which takes little time.
 
 ### Inviting your new bot
 You need your Discord application's client ID found [here](https://discordapp.com/developers/applications/me) to invite your newly created bot. Select your Discord application and copy down the **Client ID**.
