@@ -39,7 +39,7 @@ Add the following entry at the end of the file:
 @reboot ~/YourPathToInsightGitFolder/scripts/insight_start.sh
 ```
 
-Save this file by typing **'CRTL-X'**, **'Y'**, **'ENTER'** if you are using **nano**. Now when Ubuntu starts the Insight startup script will be called, creating a screen session named **eveInsight**.
+Save this file with the shortcuts: **'CRTL-X'**, **'Y'**, **'ENTER'** if you are using **nano**. Now when Ubuntu starts the Insight startup script will be called, creating a screen session named **eveInsight**.
  
 
 
