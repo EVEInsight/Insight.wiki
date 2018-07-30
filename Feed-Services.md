@@ -1,5 +1,20 @@
 Insight provides live killmail feeds streamed from zKillboard. Feeds can be created in any Discord text channel and can be fully customized using the ```!settings``` command. Each Discord text channel can have a maximum of 1 feed service. Feed services cannot be created in group conversations or direct messages.
 
+# Table of contents
+- [Base Feed Types](#base-feed-types)
+  * [Entity](#entity)
+    + [Available configuration settings](#available-configuration-settings)
+  * [Capital Radar](#capital-radar)
+    + [Available configuration settings](#available-configuration-settings-1)
+    + [How radar filtering works](#how-radar-filtering-works)
+- [Preconfigured Feeds](#preconfigured-feeds)
+  * [Super losses](#super-losses)
+  * [Abyssal losses](#abyssal-losses)
+  * [Excavator losses](#excavator-losses)
+  * [Alliance Tournament system stream](#alliance-tournament-system-stream)
+  * [Officer Hunter](#officer-hunter)
+  * [Universal supers](#universal-supers)
+  * [Alliance Tournament Ship Radar](#alliance-tournament-ship-radar)
 # Base Feed Types
 Base feeds offer full customization and configuration editing.
 ## Entity 
