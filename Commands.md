@@ -1,8 +1,10 @@
 This page describes all available Insight commands and their functions. 
 
-Insight commands are prefixed with either ```!``` or ```?```. Insight has no positional arguments and instead relies on interface dialog to provide options. When prompted for a choice, Insight will request the user to enter a number corresponding to an available choice.
+Insight commands are prefixed with either ```!``` or ```?```. Insight has no positional arguments and instead relies on interface dialog to provide options. When prompted for a choice, Insight will request the user to enter a number corresponding to an available option.
 
 Commands are case-insensitive. If a user misspells or enters an invalid command, Insight will provide suggested, similar matched commands. If the user enters an unsupported command due to channel type, Insight will alert the user.
+
+When in doubt, the only command you need to remember is ```!help```. The ```!help``` command points you to every possible command, feature, and modifiable option.
 
 # Table of contents
 - [Commands](#commands)
@@ -13,6 +15,7 @@ Commands are case-insensitive. If a user misspells or enters an invalid command,
   * [!stop](#-stop)
   * [!remove](#-remove)
   * [!about](#-about)
+  * [!status](#-status)
   * [!sync](#-sync)
     + [Direct message !sync options](#direct-message--sync-options)
     + [Discord text channel !sync options](#discord-text-channel--sync-options)
@@ -43,6 +46,9 @@ Shortcut command to delete a feed in a given channel. All feed configuration set
 
 ## !about
 Display version information, credits, and a Github repository link.
+
+## !status
+Display information about the currently running feed.
 
 ## !sync
 Access the SSO token syncing dialog. Token syncing is a radar feed feature to sync ally contacts from EVE. Ally contacts are blacklisted from appearing as potential targets in radar feeds. The SSO token dialog has the following options and differing behavior in direct messages and feed services:
