@@ -79,7 +79,6 @@ Radar feeds can utilize a SSO token to pull standings from EVE and blacklist all
      * Updates the channel's ally blacklist. This option only updates the cached ally blacklist from contact tokens as it does not force an ESI pull. This task is automatically ran in the background so it is unnecessary to run this command.
     * Force sync is ran automatically every 1.5 hours. 
     * Insight will alert of changed token settings during automatic syncing:
-         * The first sync after bot startup will post a token status message regardless 
-         * Subsequent syncs will not trigger a token message unless:
-              * A contact's standing was modified in-game or a contact was added or deleted.
+         * Sync info dialog warning triggers:
+              * A contact's standing level was modified, a contact was added, or a contact was deleted in-game.
               * One of the feed tokens was deleted, revoked, or became invalid.
