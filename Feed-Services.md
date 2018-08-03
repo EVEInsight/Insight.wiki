@@ -75,12 +75,12 @@ Available after creation using the ```!settings``` command. Some of these option
 
 ### How radar filtering works
 1. Insight receives a mail and determines the number of minutes ago it occurred. Ignore if delay exceeds the radar set max age.
-1. Determine if the system is within the specified lightyear range of at least one of the base systems. Mail is ignored if it's not within range of any system.
-2. Filter all attacking ship groups, applying a whitelist of tracked groups. Ignore mail if remainder count is equal to 0.
-3. Insight takes the whitelisted attackers from step 2 and applies a blacklist of your allied contacts. Ignore mail if remainder count is equal to 0.
-4. Determine attacker flying in the highest valued ship group from the remaining filtered attackers in step 4. This highest attacker and their ship type will make the visual embed.
-5. Determine if Insight can mention then match the mention mode of the highest attacking ship group from step 4 with radar settings.
-6. Enqueue visual mail for posting.
+2. Determine if the system is within the specified lightyear range of at least one of the base systems. Mail is ignored if it's not within range of any system.
+3. Filter all attacking ship groups, applying a whitelist of tracked groups. Ignore mail if remainder count is equal to 0.
+4. Insight takes the whitelisted attackers from step 3 and applies a blacklist of your allied contacts. Ignore mail if remainder count is equal to 0.
+5. Determine attacker flying in the highest valued ship group from the remaining filtered attackers in step 4. This highest attacker and their ship type will make the visual embed.
+6. Determine if Insight can mention then match the mention mode of the highest attacking ship group from step 5 with radar settings.
+7. Enqueue visual mail for posting.
 
 # Preconfigured Feeds
 Preconfigured feeds are derived from base feeds and offer a custom spin on features/settings. Preconfigured feeds require no initial option setup and are mostly static/unchangeable. New preconfigured are added all the time!
