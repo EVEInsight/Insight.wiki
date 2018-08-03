@@ -19,7 +19,7 @@ Insight provides live killmail feeds streamed from zKillboard. Feeds can be crea
 # Base Feed Types
 Base feeds offer full customization and configuration editing.
 ## Entity 
-This feed displays PvP activity for a set of tracked entities. Entities are characters, corporations, or alliances. This feed type is ideal for personal, corporate, alliance, or coalition killboard streaming. Multiple entities can be added to the entity feed for tracking multiple pilots, corps, etc. 
+This feed displays PvP activity for a set of tracked entities. Entities are characters, corporations, or alliances. This feed type is ideal for personal, corporate, alliance, or coalition killboard streaming. Multiple entities can be added to the entity feed to track multiple pilots, or corps.
 
 ![](https://raw.githubusercontent.com/Nathan-LS/Insight/dev/docs/images/entity_k.png)
 
