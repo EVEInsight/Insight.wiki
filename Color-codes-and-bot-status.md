@@ -1,4 +1,4 @@
-Insight utilizes various colors to provide various state information.
+Insight utilizes various colors to provide state information.
 
 # Table of contents
 - [Bot Status](#bot-status)
