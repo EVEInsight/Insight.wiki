@@ -1,6 +1,6 @@
 This page describes all available Insight commands and their functions. 
 
-Insight commands are prefixed with either ```!``` or ```?```. Insight has no positional arguments and instead relies on interface dialog to provide options. When prompted for a choice, Insight will request the user to enter a number corresponding to an available option.
+Insight commands are prefixed with either ```!``` or ```?```. Commands have no positional arguments so text prompts are used to provide options. When prompted for a choice, Insight will request the user to enter a number corresponding to an available option.
 
 Commands are case-insensitive. If a user misspells or enters an invalid command, Insight will provide suggested, similar matched commands. If the user enters an unsupported command due to channel type, Insight will alert the user.
 
@@ -69,7 +69,8 @@ Access the SSO token syncing dialog. Token syncing is a radar feed feature to sy
 ### Discord text channel !sync options
 Radar feeds can utilize a SSO token to pull standings from EVE and blacklist allies(blues) from appearing as potential targets.
 * Add new token
-     * Opens a direct conversation for security with the user and prompts for token selection. Insight will assign an SSO token to the channel upon successful selection. Multiple tokens can be added to sync multiple alliances, corps, etc. In the case of radar feeds, Insight will merge conflicting contacts using the highest standing value to determine ally status. Example: 2 tokens have Alliance A as contact but with levels -10 and +5. Alliance A with standing +5 will be considered an ally and not an enemy.
+     * Opens a direct conversation for security with the user and prompts for token selection. Insight will assign an SSO token to the channel upon successful selection. Multiple tokens can be added to sync multiple alliances, corps, 
+     * Insight will merge conflicting contacts using the highest standing value to determine ally status. Example: 2 tokens have Alliance A as contact but with levels -10 and +5. Alliance A with standing +5 will be considered an ally and not an enemy by the feed.
      * Multiple tokens can be added per feed.
      * If a token is revoked, Insight will delete all contacts associated with the token for the channel.
      * Ensure Insight can direct message you. Insight opens a direct message with you for security for selecting a token.
