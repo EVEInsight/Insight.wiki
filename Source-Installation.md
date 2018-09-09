@@ -17,7 +17,7 @@ This installation guide covers installing Insight and the required packages from
 - [Further Reading](#further-reading)
 
 # Requirements (running from source)
-* Python 3.5.3+ (prior versions of Python will not work)
+* Python 3.6 (Prior versions of Python will not work. Python 3.7+ is untested.)
 * Packages in requirements.txt
 * Docker
 * The latest [sqlite-latest.sqlite.bz2](https://www.fuzzwork.co.uk/dump/) from Fuzzwork
@@ -26,7 +26,7 @@ This installation guide covers installing Insight and the required packages from
 # Installation steps
 This guide will step you through setting up Insight with Ubuntu server. It is strongly recommended to use Linux over Windows as you will need Docker to make the Swagger Client library. You will be unable to run Docker with Windows 10 Home since Windows 10 Professional is required. 
 
-Note: A recent version of Ubuntu 18.04+ is recommended as Python 3.6 is included in the default repositories. You will need to build Python 3.5.3+ from source if your Linux distribution only includes an earlier version of python in the repositories.  
+Note: A recent version of Ubuntu 18.04+ is recommended as Python 3.6 is included in the default repositories. You will need to build Python 3.6 from source if your Linux distribution only includes an earlier version of python in the repositories.  
 
 Let's start by making sure we have all of the required packages needed to run Insight:
 ```
@@ -41,7 +41,7 @@ You should see:
 ```
 Python 3.6.5
 ```
-Note: Insight requires at least Python 3.5.3+. Earlier versions of Python will not work.
+Note: Insight requires at Python 3.6. Earlier versions of Python will not work.
 
 ### Cloning the project and making your virtualenv
 Navigate to where you wish to keep the Insight project and make a new project directory. In this example, we will create a directory in the current user's home directory to store files.
