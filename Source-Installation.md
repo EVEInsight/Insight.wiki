@@ -41,7 +41,7 @@ You should see:
 ```
 Python 3.6.5
 ```
-Note: Insight requires at Python 3.6. Earlier versions of Python will not work.
+Note: Insight requires Python 3.6. Earlier versions of Python will not work.
 
 ### Cloning the project and making your virtualenv
 Navigate to where you wish to keep the Insight project and make a new project directory. In this example, we will create a directory in the current user's home directory to store files.
