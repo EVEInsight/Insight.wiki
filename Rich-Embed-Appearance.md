@@ -11,6 +11,6 @@ Users can change the appearance of posted Discord rich embeds by running ```!set
 | Type | Image | Notes |
 |---|---|---|
 |Full|![](https://github.com/Nathan-LS/Insight/blob/dev/docs/images/radar_full.png?raw=true)||
-|Functional|![](https://github.com/Nathan-LS/Insight/blob/dev/docs/images/radar_functional.png?raw=true)||
+|Utility|![](https://github.com/Nathan-LS/Insight/blob/dev/docs/images/radar_functional.png?raw=true)||
 |Compact|![](https://github.com/Nathan-LS/Insight/blob/dev/docs/images/radar_compact.png?raw=true)||
 |Link-only|![](https://github.com/Nathan-LS/Insight/blob/dev/docs/images/link_only.png?raw=true)||
