@@ -10,7 +10,7 @@ Users can change the appearance of posted Discord rich embeds by running ```!set
 # Radar feed and derivatives
 | Type | Image | Notes |
 |---|---|---|
-|Full|![](https://github.com/Nathan-LS/Insight/blob/experimental/docs/images/radar/full.png?raw=true)||
+|Full|![](https://github.com/Nathan-LS/Insight/blob/experimental/docs/images/radar/full.png?raw=true)| Route buttons are broken on mobile. |
 |Utility|![](https://github.com/Nathan-LS/Insight/blob/experimental/docs/images/radar/utility.png?raw=true)||
 |Compact|![](https://github.com/Nathan-LS/Insight/blob/experimental/docs/images/radar/compact.png?raw=true)||
 |Link-only|![](https://github.com/Nathan-LS/Insight/blob/experimental/docs/images/radar/link.png?raw=true)||
