@@ -94,9 +94,9 @@ bunzip2 sqlite-latest.sqlite.bz2
 ### Configuration Steps
 We now need to create Discord and CCP Developer applications.
 
-Open the file **Insight/default-config.ini** in a text editor or run this command if using the command line interface:
+Open the file **default-config.ini** in a text editor or run this command if using the command line interface:
 ```
-nano Insight/default-config.ini
+nano default-config.ini
 ```
 
 #### Discord
@@ -142,7 +142,7 @@ callback_url = ExampleCallbackURLGoesHere
 Save and rename your configuration file to **config.ini**, moving it to the current directory. If you are using nano and the CLI, use the following shortcuts: **'CRTL-X'**, **'Y'**, **'ENTER'** and run the command:
 
 ```
-mv Insight/default-config.ini config.ini
+mv default-config.ini config.ini
 ```
 
 
