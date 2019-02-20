@@ -30,7 +30,7 @@ Note: A recent version of Ubuntu 18.04+ is recommended as Python 3.6 is included
 Let's start by making sure we have all of the required packages needed to run Insight:
 ```
 sudo apt-get update
-sudo apt-get install curl git python3 python3-pip python3-venv wget unzip
+sudo apt-get install git python3 python3-dev python3-pip python3-venv wget unzip
 ```
 When you run the command 
 ```
