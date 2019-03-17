@@ -32,6 +32,8 @@ Users can change the appearance of posted Discord rich embeds by running ```!set
 ![](https://github.com/Nathan-LS/Insight/blob/development/docs/images/appearances/entity_compact2.png?raw=true)
 ## Compact 3
 ![](https://github.com/Nathan-LS/Insight/blob/development/docs/images/appearances/entity_compact3.png?raw=true)
+## Compact Tracked
+![](https://github.com/Nathan-LS/Insight/blob/development/docs/images/appearances/entity_compact_tracked.png?raw=true)
 ## Abbreviated
 ![](https://github.com/Nathan-LS/Insight/blob/development/docs/images/appearances/entity_abbreviated.png?raw=true)
 ## Utility
