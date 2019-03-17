@@ -5,6 +5,7 @@ Users can change the appearance of posted Discord rich embeds by running ```!set
   * [Compact](#compact)
   * [Compact 2](#compact-2)
   * [Compact 3](#compact-3)
+  * [Compact Tracked](#compact-tracked)
   * [Abbreviated](#abbreviated)
   * [Utility](#utility)
   * [Link-only](#link-only)
