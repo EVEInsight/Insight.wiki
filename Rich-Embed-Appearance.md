@@ -1,3 +1,5 @@
+> **NOTE:** This wiki is being moved to [wiki.eveinsight.net](https://wiki.eveinsight.net/appearances). You can find the updated current page [here](https://wiki.eveinsight.net/appearances).
+
 Users can change the appearance of posted Discord rich embeds by running ```!settings``` and selecting ```Change visual appearance```. Appearance switching is available for all feed types (including preconfigured feeds).
 
 # Table of contents 
